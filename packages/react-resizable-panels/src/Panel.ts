@@ -1,5 +1,6 @@
-import { isBrowser } from "#is-browser";
 import { isDevelopment } from "#is-development";
+
+const isBrowser = typeof window !== "undefined";
 import {
   ForwardedRef,
   HTMLAttributes,

@@ -1,6 +1,6 @@
-import { isBrowser } from "#is-browser";
 import { useLayoutEffect as useLayoutEffectBrowser } from "react";
 
-const useIsomorphicLayoutEffect = isBrowser ? useLayoutEffectBrowser : () => {};
+const useIsomorphicLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffectBrowser : () => {};
 
 export default useIsomorphicLayoutEffect;
